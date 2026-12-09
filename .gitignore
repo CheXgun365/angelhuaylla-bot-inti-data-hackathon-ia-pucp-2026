@@ -1,0 +1,30 @@
+# Data de la competencia (se baja de Kaggle, no se sube a GitHub)
+data/*
+!data/README.md
+*.npz
+*.csv
+
+# Caché del GFS y salidas del producto
+gfs_cache.npz
+salidas/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Modelos y bundles generados en Kaggle
+*.pt
+*.onnx
+*.zip
+
+# Claves y entorno
+.env
+kaggle.json
+.vercel
+.env*
